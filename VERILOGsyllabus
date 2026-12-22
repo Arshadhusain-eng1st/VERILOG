@@ -1,0 +1,113 @@
+LEVEL 3: Verilog HDL syllabus
+12 modules • Beginner to intermediate • Practical coding included
+
+Module 1: Introduction to Verilog
+- What is HDL?
+- What is Verilog?
+- Verilog vs C vs VHDL
+- Applications of Verilog
+- Hardware vs software thinking
+- Verilog design flow
+- Structure of a Verilog program
+
+Module 2: Module and Ports
+- What is a module?
+- module and endmodule
+- Input, output and inout
+- Port declaration
+- Module instantiation
+- Hierarchical design
+- Naming conventions
+
+Module 3: Data Types and Numbers
+- Wire
+- Reg
+- Integer
+- Vectors and buses
+- Signed and unsigned numbers
+- Binary, decimal, hexadecimal and octal
+- 4-state logic: 0, 1, X, Z
+- Parameters and local parameters
+
+Module 4: Operators
+- Arithmetic operators
+- Logical operators
+- Bitwise operators
+- Reduction operators
+- Relational operators
+- Equality operators
+- Shift operators
+- Concatenation and replication
+
+Module 5: Gate-Level and Dataflow Modelling
+- Gate primitives
+- AND, OR, NOT, NAND, NOR, XOR, XNOR
+- Continuous assignment using assign
+- Conditional operator ?:
+- Implementing logic equations
+- Full adder and half adder
+
+Module 6: Behavioural Modelling
+- initial block
+- always block
+- Blocking assignment =
+- Non-blocking assignment <=
+- if, else, case
+- casez and casex
+- Sensitivity lists
+- Combinational and sequential behaviour
+
+Module 7: Combinational Circuit Design
+- Half adder and full adder
+- Multiplexer (2:1, 4:1, 8:1)
+- Demultiplexer
+- Encoder and decoder
+- Priority encoder
+- Comparator
+- ALU basics
+
+Module 8: Sequential Circuit Design
+- Clock and clock edge
+- D, SR, JK and T flip-flops
+- Synchronous and asynchronous reset
+- Registers
+- Shift registers
+- Counters
+- Up/down counters
+- Clock enable
+
+Module 9: FSM Design
+- What is a Finite State Machine?
+- Moore machine
+- Mealy machine
+- State diagram
+- State encoding
+- FSM implementation in Verilog
+- Sequence detector
+- Traffic light controller
+
+Module 10: Arrays and Memories
+- Packed and unpacked concepts (basic introduction)
+- Memory arrays
+- Register arrays
+- ROM modelling
+- RAM modelling
+- Memory read and write operations
+
+Module 11: Functions, Tasks and Design Hierarchy
+- Functions
+- Tasks
+- Parameters
+- Generate blocks
+- for generate
+- Reusable modules
+- Structural hierarchy
+
+Module 12: Verilog Coding Practices
+- Synthesizable vs non-synthesizable code
+- Latch inference
+- Combinational logic coding guidelines
+- Sequential logic coding guidelines
+- Reset design
+- Common coding mistakes
+- Clean and reusable RTL
